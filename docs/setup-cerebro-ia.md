@@ -1,6 +1,6 @@
 # Setup do Cérebro de IA — plano e status
 
-Status: **PENDENTE — nada foi instalado nem alterado no PC ainda.**
+Status: **PARCIAL — Obsidian instalado; restauração do Drive feita; conexão com o PC ainda indisponível para esta sessão.**
 Motivo: a sessão na nuvem não acessa o computador (IdeapadS145). As pastas
 `Cerebro-de-IA` e `Projetos Claude` aparecem como indisponíveis para sessões
 na nuvem no Remote Control.
@@ -115,7 +115,9 @@ se necessário. Depois, pedir nova tentativa nesta sessão.
 
 ## Pendências
 
-- Confirmar se Obsidian e Claude Code CLI já estão instalados.
+- Obsidian: instalado no PC (confirmado pelo dono em 2026-12-10).
+- Confirmar Claude Code CLI e pacotes Python (pandas, openpyxl, duckdb).
+- Restauração da Lixeira: `_memoria`, `_MODELO`, `.claude`, `CLAUDE.md`, `reuniao` e `dashboard` voltaram para a pasta original (conferido pelo conector em 2026-12-10).
 - Verificar se o cofre está em modo de sincronização "streaming" ou "espelhado".
 - Revisar quais skills e plugins não serão usados e podem ser removidos.
 - Decidir a fonte da verdade da memória (proposta: cofre Obsidian).
