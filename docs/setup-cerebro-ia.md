@@ -34,6 +34,41 @@ conferida antes de apagar.
 7. **Sincronização:** `.env` não fica no Drive (usar variável de ambiente).
    `.obsidian` excluída da sincronização ou modo espelhado.
 
+## Inventário do Drive (lido pelo conector em 2026-12-10)
+
+Pasta `G:\Meu Drive\Cerebro-de-IA`: 157 itens (51 pastas, 106 arquivos).
+
+```
+Cerebro-de-IA/
+  .cowork-mem/memory.db          <- duplicado (1)
+  .obsidian/                     <- configuração do cofre (manter na raiz)
+  Lotomania_jogos_2026-12-08.txt <- avulso, fora de lugar
+  Seu Cérebro de I.A/            <- kit inteiro, aninhado um nível abaixo
+    .agents/skills/              <- duplicado de .claude/skills?
+    .claude/skills/ + settings.json
+    .cowork-mem/memory.db        <- duplicado (2)
+    _MODELO/
+    _memoria/  (equipe, estudos, jogos, metodo, pessoal, tecnicas, MEMORY.md...)
+    projetos/MBA Vingadores/
+    AGENTS.md, CLAUDE.md, GEMINI.md, COMO INSTALAR..., 00/01 (manual)
+```
+
+Limitação: o conector do Drive não consegue mover nem apagar esses itens
+(`canMoveItemWithinDrive` e `canTrash` = false). Por isso a consolidação
+precisa ser feita no Explorador de Arquivos (G:), com confirmação sua.
+
+## Plano de consolidação (a confirmar)
+
+1. Mover o conteúdo de `Seu Cérebro de I.A` para a raiz `Cerebro-de-IA`, e
+   então apagar a pasta vazia. A raiz vira o cofre único.
+2. Comparar os dois `memory.db` (data de modificação e tamanho). Manter o mais
+   recente como memória canônica. O outro vai para `_arquivo-antigo`, não é apagado.
+3. Comparar `.agents/skills` com `.claude/skills`. Se forem iguais, manter
+   `.claude/skills` e arquivar `.agents`.
+4. Mover `Lotomania_jogos_2026-12-08.txt` para `_memoria/jogos`.
+5. Manter `projetos/MBA Vingadores` como está.
+6. Nada é apagado sem sua confirmação.
+
 ## Checklist de instalação (PowerShell no PC)
 
 ```bash
