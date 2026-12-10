@@ -57,7 +57,31 @@ Limitação: o conector do Drive não consegue mover nem apagar esses itens
 (`canMoveItemWithinDrive` e `canTrash` = false). Por isso a consolidação
 precisa ser feita no Explorador de Arquivos (G:), com confirmação sua.
 
-## Plano de consolidação (a confirmar)
+## Status em 2026-12-10 (recomeço)
+
+Decisão do dono: o que se perdeu hoje na pasta do Drive foi treino e pode
+ser desconsiderado. Daqui para frente, o cérebro é reconstruído a partir
+desta base, e as falhas de agora servem de aprendizado.
+
+- Itens que foram para a Lixeira do Drive hoje (≈18:22 UTC): `_memoria`,
+  `_MODELO`, `.claude`, `CLAUDE.md`, o `.cowork-mem` do kit, `reuniao`,
+  `dashboard` e arquivos dentro deles. Ficam recuperáveis na Lixeira até
+  cerca de 2027-01-09. Se o dono mudar de ideia, a restauração é pela
+  Lixeira do drive.google.com.
+- Ativos: `.obsidian`, `.cowork-mem` da raiz (`memory.db` de 65.536 bytes),
+  `Seu Cérebro de I.A/.agents`, `Seu Cérebro de I.A/projetos`, `_arquivo-antigo`,
+  `MBA Vingadores/modelo`, `fundacao`, `skills`, `scripts`, e a Lotomania.
+- Conexão com o PC: continua indisponível para esta sessão (IdeapadS145 não
+  oferece as pastas Cerebro-de-IA e Projetos Claude para sessões na nuvem).
+  Portanto, instalação e reconexão do cofre dependem de execução no PC.
+
+## Plano de consolidação (revisado, a partir do recomeço)
+
+Antes do plano antigo, a nova ordem é: (1) reinstalar o checklist abaixo no PC;
+(2) recriar o kit em uma única pasta, `Cerebro-de-IA`, sem a subpasta aninhada;
+(3) só então registrar memória e skills.
+
+## Plano de consolidação antigo (superado)
 
 1. Mover o conteúdo de `Seu Cérebro de I.A` para a raiz `Cerebro-de-IA`, e
    então apagar a pasta vazia. A raiz vira o cofre único.
