@@ -7,7 +7,14 @@ na nuvem no Remote Control.
 
 ## Local único da verdade
 
+Decisão do dono: o cérebro principal fica no Google Drive, na pasta mais antiga
+e maior (`G:\Meu Drive\Cerebro-de-IA`). Tudo do cérebro deve ser centralizado ali.
+Qualquer cópia encontrada no desktop foi direcionada por engano e deve ser
+conferida antes de apagar.
+
 - Cofre Obsidian: `G:\Meu Drive\Cerebro-de-IA` (memória canônica: nota `MEMORY`).
+- Regras para o cofre no Drive: `.env` nunca no Drive; pasta `.obsidian`
+  excluída da sincronização ou modo espelhado, para evitar conflito de plugin.
 - Projeto de dados: `G:\Meu Drive\Projetos Claude\MBA Vingadores`.
 - Registro deste plano: `docs/setup-cerebro-ia.md` no repositório
   `neiclaudinei/neiclaudinei`, branch `claude/friendly-brahmagupta-nrl335`.
