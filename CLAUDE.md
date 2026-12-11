@@ -15,6 +15,17 @@ A sessão na nuvem não enxerga o C:. Então ela não grava no cérebro. Quando 
 
 Esse arquivo é só uma fila de pendências. Quando o item for aplicado no C:, a linha deve ser marcada como feita.
 
+## O que está instalado neste repositório (para não reinstalar)
+
+Tudo que precisa sobreviver a uma sessão limpa fica commitado aqui. Uma sessão nova que abrir este repositório já recebe tudo abaixo, sem instalar de novo:
+
+- **Skills do projeto** em `.claude/skills/`: `criar-apresentacao`, `dashboard-claude-code`, `dashboard-storytelling`, `estudar-com-claude`, `preparar-vaga`, `tarefas-do-trabalho`.
+- **Agente** em `.claude/agents/`: `auditor-seguranca-app`.
+- **Dependência** em `package.json`: `playwright` 1.63.0. Para instalar numa sessão nova, rodar `npm install`.
+- **Documentação** em `docs/`: `setup-cerebro-ia.md`, `catalogo-skills-e-agentes.md` e `pendencias-cerebro.md`.
+
+Skills que não estiverem em uso podem ser removidas de `.claude/skills/` num commit próprio, sempre com confirmação do dono. Não remover nada sem pedir antes.
+
 ## Memória desta sessão
 
 A memória automática desta sessão (ferramentas `memory_*`) guarda apenas poucas notas e não substitui o cérebro. Não usar para registrar regras de trabalho do dono: essas vão para o cérebro, conforme acima.
