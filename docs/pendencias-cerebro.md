@@ -2,6 +2,14 @@
 
 Fila de itens que precisam ser gravados no cérebro (`Cerebro-de-IA` no C:) por uma sessão no PC. Ver `CLAUDE.md` na raiz deste repositório.
 
+## Caminho do cofre no C: (confirmado por print em 2026-12-11)
+
+- Cofre: `Documentos\Obsidian Vault` (sincronizado pelo OneDrive).
+- Dentro dele: `.obsidian`, `Seu Cérebro de I.A` (conteúdo), `Bem-vindo.md` (197 bytes), `Sem título.md` (0 bytes).
+- Antes de abrir no Obsidian: esperar os ícones de sincronização do OneDrive terminarem e deixar `Seu Cérebro de I.A` com "Sempre manter neste dispositivo", para nenhum arquivo ficar só na nuvem.
+- `Sem título.md` (0 bytes): excluir, pela regra acima.
+- `Bem-vindo.md`: ver o conteúdo antes. Se for só o texto padrão do Obsidian, pode excluir; se tiver algo, ligar ao hub.
+
 ## Regra para pontas soltas do grafo
 
 - **Tem consolidação** (conteúdo que pertence a uma nota que já existe no hub): ligar à nota certa com `[[link]]`.
