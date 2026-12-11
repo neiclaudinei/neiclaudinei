@@ -2,6 +2,12 @@
 
 Fila de itens que precisam ser gravados no cérebro (`Cerebro-de-IA` no C:) por uma sessão no PC. Ver `CLAUDE.md` na raiz deste repositório.
 
+## Regra para pontas soltas do grafo
+
+- **Tem consolidação** (conteúdo que pertence a uma nota que já existe no hub): ligar à nota certa com `[[link]]`.
+- **Sem referência e sem conteúdo** (nota vazia, sem ligação a nada): excluir, para não ficar fora da árvore.
+- **Dúvida**: não excluir. Registrar aqui e perguntar ao dono.
+
 Formato: data | o que gravar | onde no cérebro | status
 
 | Data | O que gravar | Onde no cérebro | Status |
